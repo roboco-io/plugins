@@ -11,6 +11,6 @@
   "devDependencies": {
     "vitest": "^3.2.1",
     "yaml": "^2.7.1",
-    "@vitest/coverage-v8": "^3.2.1"
+    "@vitest/coverage-v8": "^5.1.2"
   }
 }
